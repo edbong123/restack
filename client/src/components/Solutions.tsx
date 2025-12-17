@@ -79,7 +79,7 @@ export default function Solutions() {
     <section className="py-24 bg-secondary/30">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-4xl font-display font-bold mb-6">Beyond landing pages and prototypes.</h2>
+          <h2 className="text-4xl font-display font-bold mb-6">Beyond landing pages and prototypes</h2>
           <p className="text-lg text-muted-foreground">
             One AI-powered platform to build websites, store fonts, business solutions and AI agents. Here are a few things our customers have built:
           </p>
