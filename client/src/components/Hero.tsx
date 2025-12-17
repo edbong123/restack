@@ -167,10 +167,28 @@ export default function Hero() {
           </div>
 
           {/* Process Flow */}
-          <div className="mt-12 max-w-3xl mx-auto text-sm md:text-base text-muted-foreground/80 animate-in fade-in slide-in-from-bottom-12 duration-700 delay-400">
-            <p className="leading-relaxed">
-              Describe what you need <span className="text-primary font-bold">→</span> detect and deploy open source solutions where you want it. <span className="text-primary font-bold">→</span> access your data and software with AI <span className="text-primary font-bold">→</span> Start vibe coding your apps and interfaces yourself or with a partners.
-            </p>
+          <div className="mt-12 max-w-4xl mx-auto animate-in fade-in slide-in-from-bottom-12 duration-700 delay-400">
+            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-left md:text-center">
+              <div className="flex-1 flex flex-col items-center gap-2">
+                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">1</div>
+                <p className="text-sm text-muted-foreground">Describe what you need</p>
+              </div>
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50" />
+              <div className="flex-1 flex flex-col items-center gap-2">
+                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">2</div>
+                <p className="text-sm text-muted-foreground">Detect & deploy open source</p>
+              </div>
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50" />
+              <div className="flex-1 flex flex-col items-center gap-2">
+                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">3</div>
+                <p className="text-sm text-muted-foreground">Access data with AI</p>
+              </div>
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50" />
+              <div className="flex-1 flex flex-col items-center gap-2">
+                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">4</div>
+                <p className="text-sm text-muted-foreground">Vibe code your apps</p>
+              </div>
+            </div>
           </div>
 
           {/* Stack Visualization */}
