@@ -19,7 +19,7 @@ export default function Hero() {
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20 animate-in fade-in slide-in-from-bottom-4 duration-700">
             <Sparkles className="w-4 h-4" />
-            <span>AI-Native Infrastructure for SMBs</span>
+            <span>From AI to ROI</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl font-display font-bold tracking-tight text-foreground animate-in fade-in slide-in-from-bottom-8 duration-700 delay-100">
@@ -30,7 +30,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-8 duration-700 delay-200">
-            A modular open source back-end that allows you to production-ready website, stores, business solutions and agents by chatting with AI.
+            A modular open source back-end that allows you to rapidly launch production-ready website, stores, business solutions and agents by chatting with AI.
           </p>
 
           {/* Interactive Chat Input */}
@@ -52,11 +52,13 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Process Flow */}
-          <div className="mt-12 max-w-3xl mx-auto text-sm md:text-base text-muted-foreground/80 animate-in fade-in slide-in-from-bottom-12 duration-700 delay-400">
-            <p className="leading-relaxed">
-              Describe what you need <span className="text-primary font-bold">→</span> detect and deploy open source solutions where you want it. <span className="text-primary font-bold">→</span> access your data and software with AI <span className="text-primary font-bold">→</span> Start vibe coding your apps and interfaces yourself or with a partners.
-            </p>
+          {/* Process Flow Infographic */}
+          <div className="mt-16 max-w-5xl mx-auto animate-in fade-in slide-in-from-bottom-12 duration-700 delay-400">
+            <img 
+              src="/images/final-infographic-v2.png" 
+              alt="Minutes to Launch Process: Describe, Deploy, Access, Vibe Code" 
+              className="w-full h-auto rounded-xl shadow-sm hover:shadow-md transition-shadow duration-500"
+            />
           </div>
 
           {/* Stack Visualization */}
