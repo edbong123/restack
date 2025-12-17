@@ -1,5 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
+import { NotificationBell } from "@/components/NotificationBell";
+import { useAuth } from "@/_core/hooks/useAuth";
+
+function AuthenticatedNotifications() {
+  const { isAuthenticated } = useAuth();
+  
+  if (!isAuthenticated) {
+    return null;
+  }
+  
+  return <NotificationBell />;
+}
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -39,6 +51,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             </nav>
           </div>
           <div className="flex items-center gap-4">
+            <AuthenticatedNotifications />
             <Button variant="ghost" className="hidden sm:flex">
               Log in
             </Button>
