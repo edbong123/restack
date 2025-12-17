@@ -15,9 +15,8 @@ export default function UseCases() {
         </div>
 
         <Tabs defaultValue="use-cases" className="w-full max-w-5xl mx-auto">
-          <TabsList className="grid w-full grid-cols-4 mb-12">
+          <TabsList className="grid w-full grid-cols-3 mb-12">
             <TabsTrigger value="use-cases">Use Cases</TabsTrigger>
-            <TabsTrigger value="paths">Three Paths</TabsTrigger>
             <TabsTrigger value="tools">Tools</TabsTrigger>
             <TabsTrigger value="approaches">Approaches</TabsTrigger>
           </TabsList>
@@ -54,28 +53,7 @@ export default function UseCases() {
             </div>
           </TabsContent>
 
-          <TabsContent value="paths" className="space-y-8">
-            <div className="grid md:grid-cols-3 gap-8">
-              <div className="bg-card p-8 rounded-2xl border shadow-sm hover:shadow-md transition-all">
-                <h3 className="text-xl font-bold mb-4">Migrate your website</h3>
-                <p className="text-muted-foreground">
-                  Enjoy AI co-Pilot, powerful WP hosting and 90+ PageSpeed.
-                </p>
-              </div>
-              <div className="bg-card p-8 rounded-2xl border shadow-sm hover:shadow-md transition-all">
-                <h3 className="text-xl font-bold mb-4">Recreate any website</h3>
-                <p className="text-muted-foreground">
-                  Turn any website into an editable WordPress draft.
-                </p>
-              </div>
-              <div className="bg-card p-8 rounded-2xl border shadow-sm hover:shadow-md transition-all">
-                <h3 className="text-xl font-bold mb-4">Start with a blank site</h3>
-                <p className="text-muted-foreground">
-                  Build your dream website in seconds with AI Website Builder.
-                </p>
-              </div>
-            </div>
-          </TabsContent>
+
 
           <TabsContent value="tools" className="space-y-8">
             <div className="grid md:grid-cols-3 gap-8">
