@@ -30,8 +30,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-8 duration-700 delay-200">
-            Replace Salesforce and HubSpot with an AI-native stack you own. 
-            Build custom CRMs, workflows, and dashboards in minutes just by chatting.
+            A modular open source back-end that allows you to production-ready website, stores, business solutions and agents by chatting with AI.
           </p>
 
           {/* Interactive Chat Input */}
@@ -42,7 +41,7 @@ export default function Hero() {
               </div>
               <Input 
                 type="text" 
-                placeholder="Build a CRM for a Real Estate firm with 50 agents..." 
+                placeholder="Build a production ready CRM..." 
                 className="w-full pl-12 pr-36 h-14 text-lg bg-transparent border-none focus-visible:ring-0 shadow-none placeholder:text-muted-foreground/60"
               />
               <div className="absolute right-2">
@@ -51,6 +50,13 @@ export default function Hero() {
                 </Button>
               </div>
             </div>
+          </div>
+
+          {/* Process Flow */}
+          <div className="mt-12 max-w-3xl mx-auto text-sm md:text-base text-muted-foreground/80 animate-in fade-in slide-in-from-bottom-12 duration-700 delay-400">
+            <p className="leading-relaxed">
+              Describe what you need <span className="text-primary font-bold">→</span> detect and deploy open source solutions where you want it. <span className="text-primary font-bold">→</span> access your data and software with AI <span className="text-primary font-bold">→</span> Start vibe coding your apps and interfaces yourself or with a partners.
+            </p>
           </div>
 
           {/* Stack Visualization */}
