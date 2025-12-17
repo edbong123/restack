@@ -164,28 +164,28 @@ export default function Hero() {
 
           {/* Process Flow */}
           <div className="mt-12 max-w-4xl mx-auto animate-in fade-in slide-in-from-bottom-12 duration-700 delay-400">
-            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-left md:text-center">
+            <div className="flex flex-col md:flex-row items-start md:items-start justify-between gap-4 text-left md:text-center">
               <div className="flex-1 flex flex-col items-center gap-2 px-2">
                 <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm mb-2">1</div>
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   Describe what you need
                 </p>
               </div>
-              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-4" />
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-1.5" />
               <div className="flex-1 flex flex-col items-center gap-2 px-2">
                 <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm mb-2">2</div>
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   Detect and deploy open source solutions where you want it
                 </p>
               </div>
-              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-4" />
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-1.5" />
               <div className="flex-1 flex flex-col items-center gap-2 px-2">
                 <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm mb-2">3</div>
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   Access your data and software with AI
                 </p>
               </div>
-              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-4" />
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-1.5" />
               <div className="flex-1 flex flex-col items-center gap-2 px-2">
                 <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm mb-2">4</div>
                 <p className="text-sm text-muted-foreground leading-relaxed">
