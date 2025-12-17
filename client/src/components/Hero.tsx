@@ -41,18 +41,18 @@ export default function Hero() {
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20 animate-in fade-in slide-in-from-bottom-4 duration-700">
             <Sparkles className="w-4 h-4" />
-            <span>AI-Native Infrastructure for SMBs</span>
+            <span>From AI to ROI</span>
           </div>
 
           <h1 className="text-5xl md:text-7xl font-display font-bold tracking-tight text-foreground animate-in fade-in slide-in-from-bottom-8 duration-700 delay-100">
-            Your AI-Powered <br />
+            AI-Powered <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-600">
               Business Infrastructure
             </span>
           </h1>
 
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto animate-in fade-in slide-in-from-bottom-8 duration-700 delay-200">
-            A modular open source back-end that allows you to production-ready website, stores, business solutions and agents by chatting with AI.
+            A modular open source back-end that allows you to start building production-ready website, stores, business solutions and agents in minutes.
           </p>
 
           {/* Interactive Chat Input */}

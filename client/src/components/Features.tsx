@@ -83,13 +83,7 @@ export default function Features() {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <img 
-            src="/images/open-source-grid.png" 
-            alt="Open Source Ecosystem" 
-            className="rounded-2xl shadow-xl border mx-auto max-w-4xl w-full"
-          />
-        </div>
+
       </div>
     </section>
   );
