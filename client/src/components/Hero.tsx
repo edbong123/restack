@@ -75,92 +75,88 @@ export default function Hero() {
               </div>
             </div>
 
-            {/* Stack Selection Toggles */}
-            <div className="flex flex-wrap items-center justify-center gap-4 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-500">
-              <div className="flex items-center space-x-2 bg-background/50 backdrop-blur-sm px-3 py-1.5 rounded-full border border-border/50 shadow-sm">
-                <Checkbox 
-                  id="supabase" 
-                  checked={selectedTools.supabase}
-                  onCheckedChange={() => toggleTool('supabase')}
-                />
-                <label
-                  htmlFor="supabase"
-                  className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 cursor-pointer"
-                >
-                  Supabase
-                </label>
-              </div>
-
-              <div className="flex items-center space-x-2 bg-background/50 backdrop-blur-sm px-3 py-1.5 rounded-full border border-border/50 shadow-sm">
-                <Checkbox 
-                  id="payload" 
-                  checked={selectedTools.payload}
-                  onCheckedChange={() => toggleTool('payload')}
-                />
-                <label
-                  htmlFor="payload"
-                  className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 cursor-pointer"
-                >
-                  Payload
-                </label>
-              </div>
-
-              <div className="flex items-center space-x-2 bg-background/50 backdrop-blur-sm px-3 py-1.5 rounded-full border border-border/50 shadow-sm">
-                <Checkbox 
-                  id="openwebui" 
-                  checked={selectedTools.openwebui}
-                  onCheckedChange={() => toggleTool('openwebui')}
-                />
-                <label
-                  htmlFor="openwebui"
-                  className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 cursor-pointer"
-                >
-                  OpenWebUI
-                </label>
-              </div>
-
-              <div className="flex items-center space-x-2 bg-background/50 backdrop-blur-sm px-3 py-1.5 rounded-full border border-border/50 shadow-sm">
-                <Checkbox 
-                  id="posthog" 
-                  checked={selectedTools.posthog}
-                  onCheckedChange={() => toggleTool('posthog')}
-                />
-                <label
-                  htmlFor="posthog"
-                  className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 cursor-pointer"
-                >
-                  PostHog
-                </label>
-              </div>
-
+            {/* Stack Selection Categories */}
+            <div className="flex flex-wrap items-center justify-center gap-3 animate-in fade-in slide-in-from-bottom-4 duration-500 delay-500">
+              {/* LLM Selector */}
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>
-                  <Button variant="outline" size="sm" className="h-8 rounded-full px-3 border-dashed border-primary/30 text-muted-foreground hover:text-primary hover:border-primary/60 bg-transparent">
+                  <Button variant="outline" size="sm" className="h-9 rounded-full px-4 border-primary/20 bg-background/50 backdrop-blur-sm hover:bg-primary/5 hover:border-primary/40">
+                    <span className="text-muted-foreground mr-2">LLM:</span>
+                    <span className="font-medium text-foreground">OpenAI</span>
+                    <ChevronDown className="w-3.5 h-3.5 ml-2 opacity-50" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" className="w-48">
+                  <DropdownMenuItem>Anthropic</DropdownMenuItem>
+                  <DropdownMenuItem>OpenAI</DropdownMenuItem>
+                  <DropdownMenuItem>Grok</DropdownMenuItem>
+                  <DropdownMenuItem>Deepseek</DropdownMenuItem>
+                  <DropdownMenuItem>Custom</DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+
+              {/* DB Selector */}
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="outline" size="sm" className="h-9 rounded-full px-4 border-primary/20 bg-background/50 backdrop-blur-sm hover:bg-primary/5 hover:border-primary/40">
+                    <span className="text-muted-foreground mr-2">DB:</span>
+                    <span className="font-medium text-foreground">Supabase</span>
+                    <ChevronDown className="w-3.5 h-3.5 ml-2 opacity-50" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" className="w-48">
+                  <DropdownMenuItem>Supabase</DropdownMenuItem>
+                  <DropdownMenuItem>Postgres</DropdownMenuItem>
+                  <DropdownMenuItem>Redis</DropdownMenuItem>
+                  <DropdownMenuItem>Other</DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+
+              {/* CMS Selector */}
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="outline" size="sm" className="h-9 rounded-full px-4 border-primary/20 bg-background/50 backdrop-blur-sm hover:bg-primary/5 hover:border-primary/40">
+                    <span className="text-muted-foreground mr-2">CMS:</span>
+                    <span className="font-medium text-foreground">Payload</span>
+                    <ChevronDown className="w-3.5 h-3.5 ml-2 opacity-50" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" className="w-48">
+                  <DropdownMenuItem>WordPress</DropdownMenuItem>
+                  <DropdownMenuItem>Payload</DropdownMenuItem>
+                  <DropdownMenuItem>Other</DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+
+              {/* Automation Selector */}
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="outline" size="sm" className="h-9 rounded-full px-4 border-primary/20 bg-background/50 backdrop-blur-sm hover:bg-primary/5 hover:border-primary/40">
+                    <span className="text-muted-foreground mr-2">Automation:</span>
+                    <span className="font-medium text-foreground">n8n</span>
+                    <ChevronDown className="w-3.5 h-3.5 ml-2 opacity-50" />
+                  </Button>
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="start" className="w-48">
+                  <DropdownMenuItem>n8n</DropdownMenuItem>
+                  <DropdownMenuItem>Other</DropdownMenuItem>
+                </DropdownMenuContent>
+              </DropdownMenu>
+
+              {/* More Selector */}
+              <DropdownMenu>
+                <DropdownMenuTrigger asChild>
+                  <Button variant="outline" size="sm" className="h-9 rounded-full px-4 border-dashed border-primary/30 text-muted-foreground hover:text-primary hover:border-primary/60 bg-transparent">
                     <Plus className="w-3.5 h-3.5 mr-1" />
                     More
                     <ChevronDown className="w-3.5 h-3.5 ml-1 opacity-50" />
                   </Button>
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="start" className="w-48">
-                  <DropdownMenuItem>
-                    <Checkbox id="n8n" className="mr-2" />
-                    <label htmlFor="n8n" className="cursor-pointer flex-1">n8n</label>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem>
-                    <Checkbox id="keycloak" className="mr-2" />
-                    <label htmlFor="keycloak" className="cursor-pointer flex-1">Keycloak</label>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem>
-                    <Checkbox id="algolia" className="mr-2" />
-                    <label htmlFor="algolia" className="cursor-pointer flex-1">Algolia</label>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem>
-                    <Checkbox id="mcp" className="mr-2" />
-                    <label htmlFor="mcp" className="cursor-pointer flex-1">MCP</label>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem>
-                    <span className="text-muted-foreground italic text-xs pl-6">Even more...</span>
-                  </DropdownMenuItem>
+                  <DropdownMenuItem>Keycloak</DropdownMenuItem>
+                  <DropdownMenuItem>Algolia</DropdownMenuItem>
+                  <DropdownMenuItem>MCP</DropdownMenuItem>
+                  <DropdownMenuItem>Even more...</DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
             </div>
@@ -169,24 +165,32 @@ export default function Hero() {
           {/* Process Flow */}
           <div className="mt-12 max-w-4xl mx-auto animate-in fade-in slide-in-from-bottom-12 duration-700 delay-400">
             <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-left md:text-center">
-              <div className="flex-1 flex flex-col items-center gap-2">
-                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">1</div>
-                <p className="text-sm text-muted-foreground">Describe what you need</p>
+              <div className="flex-1 flex flex-col items-center gap-2 px-2">
+                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm mb-2">1</div>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Describe what you need
+                </p>
               </div>
-              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50" />
-              <div className="flex-1 flex flex-col items-center gap-2">
-                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">2</div>
-                <p className="text-sm text-muted-foreground">Detect & deploy open source</p>
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-4" />
+              <div className="flex-1 flex flex-col items-center gap-2 px-2">
+                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm mb-2">2</div>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Detect and deploy open source solutions where you want it
+                </p>
               </div>
-              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50" />
-              <div className="flex-1 flex flex-col items-center gap-2">
-                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">3</div>
-                <p className="text-sm text-muted-foreground">Access data with AI</p>
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-4" />
+              <div className="flex-1 flex flex-col items-center gap-2 px-2">
+                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm mb-2">3</div>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Access your data and software with AI
+                </p>
               </div>
-              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50" />
-              <div className="flex-1 flex flex-col items-center gap-2">
-                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm">4</div>
-                <p className="text-sm text-muted-foreground">Vibe code your apps</p>
+              <ArrowRight className="hidden md:block w-5 h-5 text-muted-foreground/50 mt-4" />
+              <div className="flex-1 flex flex-col items-center gap-2 px-2">
+                <div className="w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center font-bold text-sm mb-2">4</div>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Start vibe coding your apps and interfaces yourself or with a partner
+                </p>
               </div>
             </div>
           </div>
