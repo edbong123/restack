@@ -6,6 +6,7 @@ import Features from "@/components/Features";
 import Solutions from "@/components/Solutions";
 import UseCases from "@/components/UseCases";
 import PricingCTA from "@/components/PricingCTA";
+import AgenticEconomy from "@/components/AgenticEconomy";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <Solutions />
       <UseCases />
       <PricingCTA />
+      <AgenticEconomy />
     </Layout>
   );
 }
