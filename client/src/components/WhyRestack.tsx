@@ -17,9 +17,9 @@ export default function WhyRestack() {
             <div className="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-6">
               <Server className="w-6 h-6" />
             </div>
-            <h3 className="text-xl font-bold mb-4">Deploy Tailor-Made Solutions</h3>
+            <h3 className="text-xl font-bold mb-4">Deploy Proven Open Source</h3>
             <p className="text-muted-foreground">
-              Restack allows you to deploy a tailor made open source back-end by choosing from dozen of proven open source solutions that meet your specific needs.
+              Deploy a proven Open Source backend in minutes and easily migrate your data over, giving you a robust foundation without the lock-in.
             </p>
           </div>
 
@@ -28,9 +28,9 @@ export default function WhyRestack() {
             <div className="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-6">
               <MessageSquare className="w-6 h-6" />
             </div>
-            <h3 className="text-xl font-bold mb-4">AI-Powered Data Access</h3>
+            <h3 className="text-xl font-bold mb-4">Immediate Data Access</h3>
             <p className="text-muted-foreground">
-              All the data in your stack - from website pages to CRM records - becomes instantly available via your AI powered chat.
+              Get immediate access to all your data without having to build any UIs first. Your entire stack becomes instantly queryable.
             </p>
           </div>
 
@@ -39,9 +39,9 @@ export default function WhyRestack() {
             <div className="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-6">
               <Code2 className="w-6 h-6" />
             </div>
-            <h3 className="text-xl font-bold mb-4">Build Custom Applications</h3>
+            <h3 className="text-xl font-bold mb-4">Vibe Code Your Apps</h3>
             <p className="text-muted-foreground">
-              Then start building customized web sites and business apps that fit your specific needs yourself or work with any of our partners.
+              Use our own or any AI-assisted coding tool to start building custom apps yourself, or collaborate with our certified partners.
             </p>
           </div>
         </div>
